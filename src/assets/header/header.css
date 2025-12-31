@@ -1,0 +1,91 @@
+.topbar {
+  height: 70px;
+  background: #ffffff;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.07);
+}
+
+/* LOGO */
+.logo-text {
+  font-size: 28px;
+  font-weight: 600;
+  color: #6d6e71;
+  font-family: 'Roboto', sans-serif;
+}
+.logo-text .highlight {
+  color: #14213d;
+  font-weight: 700;
+}
+
+/* SEARCH */
+.search-box {
+  width: 420px;
+  height: 48px;
+  background: #ebebeb;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+}
+.search-icon {
+  color: #999;
+  margin-right: 12px;
+  font-size: 18px;
+}
+.search-input {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  font-size: 16px;
+  color: #6d6e71;
+}
+
+/* RIGHT SECTION */
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+/* NOTIFICATION */
+.notification {
+  position: relative;
+}
+.notification i {
+  font-size: 24px;
+  color: #232323;
+}
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: #e63946;
+  color: #fff;
+  font-size: 12px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* PROFILE */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.profile-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.profile-name {
+  font-size: 18px;
+  color: #232323;
+}
